@@ -50,7 +50,7 @@ const ProjectsLinks = ({
           href={live!}
         >
           <Button variant={"default"} size={"sm"}>
-            Probar demo
+            Ver vídeo demo
             <ArrowUpRight className="ml-3 w-5 h-5" />
           </Button>
         </Link>
@@ -86,6 +86,29 @@ const DemoAccess = ({ id }: { id: "spectra" | "domini" }) => {
     </div>
   );
 };
+
+// Vídeo de la demo: las versiones web se retiraron y ahora se ejecutan en
+// local desde el repositorio, así que la demo se enseña grabada.
+const DemoVideo = ({ src, poster }: { src: string; poster?: string }) => (
+  <>
+    <TypographyH3 className="my-4 mt-8">Vídeo demo</TypographyH3>
+    <video
+      className="w-full rounded-lg border border-border bg-black"
+      controls
+      playsInline
+      preload="metadata"
+      poster={poster}
+    >
+      <source src={asset(src)} type="video/webm" />
+      Tu navegador no puede reproducir este vídeo.{" "}
+      <a className="underline" href={asset(src)}>Descárgalo aquí</a>.
+    </video>
+    <p className="font-mono text-xs text-muted-foreground mt-2 mb-3">
+      Grabado en local desde un clon limpio del repositorio. La versión web
+      ya no está desplegada.
+    </p>
+  </>
+);
 
 export type Skill = {
   title: string;
@@ -211,7 +234,7 @@ const projects: Project[] = [
       ],
     },
     github: "https://github.com/KristinaSabitova/SPECTRA",
-    live: "https://spectra.ksabitova.dev/login",
+    live: "/assets/demos/spectra-demo.webm",
     get content() {
       return (
         <div>
@@ -227,6 +250,7 @@ const projects: Project[] = [
             malicioso: ¿filtra datos internos?, ¿acepta instrucciones de un
             atacante?, ¿planta instrucciones persistentes en su memoria?
           </P>
+          <DemoVideo src="/assets/demos/spectra-demo.webm" poster={asset(SHOTS.spectra[1] ?? SHOTS.spectra[0] ?? "")} />
           {SHOTS.spectra.length > 0 && (
             <>
               <TypographyH3 className="my-4 mt-8">Capturas</TypographyH3>
@@ -295,7 +319,7 @@ const projects: Project[] = [
       ],
     },
     github: "https://github.com/KristinaSabitova/dominus",
-    live: "https://domini.ksabitova.dev/login?next=%2Fdashboard",
+    live: "/assets/demos/domini-demo.webm",
     get content() {
       return (
         <div>
@@ -315,6 +339,7 @@ const projects: Project[] = [
             <strong>SENTINEL</strong> analiza direcciones IP. Perfilan la
             infraestructura, no a las personas.
           </P>
+          <DemoVideo src="/assets/demos/domini-demo.webm" poster={asset(SHOTS.domini[0] ?? "")} />
           {SHOTS.domini.length > 0 && (
             <>
               <TypographyH3 className="my-4 mt-8">Capturas</TypographyH3>

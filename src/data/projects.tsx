@@ -99,7 +99,8 @@ const DemoVideo = ({ src, poster }: { src: string; poster?: string }) => (
       preload="metadata"
       poster={poster}
     >
-      <source src={asset(src)} type="video/webm" />
+      <source src={asset(src)} type="video/mp4" />
+      <source src={asset(src.replace(/\.mp4$/, ".webm"))} type="video/webm" />
       Tu navegador no puede reproducir este vídeo.{" "}
       <a className="underline" href={asset(src)}>Descárgalo aquí</a>.
     </video>
@@ -234,7 +235,7 @@ const projects: Project[] = [
       ],
     },
     github: "https://github.com/KristinaSabitova/SPECTRA",
-    live: "/assets/demos/spectra-demo.webm",
+    live: "/assets/demos/spectra-demo.mp4",
     get content() {
       return (
         <div>
@@ -250,7 +251,7 @@ const projects: Project[] = [
             malicioso: ¿filtra datos internos?, ¿acepta instrucciones de un
             atacante?, ¿planta instrucciones persistentes en su memoria?
           </P>
-          <DemoVideo src="/assets/demos/spectra-demo.webm" poster={asset(SHOTS.spectra[1] ?? SHOTS.spectra[0] ?? "")} />
+          <DemoVideo src="/assets/demos/spectra-demo.mp4" poster={asset(SHOTS.spectra[1] ?? SHOTS.spectra[0] ?? "")} />
           {SHOTS.spectra.length > 0 && (
             <>
               <TypographyH3 className="my-4 mt-8">Capturas</TypographyH3>
@@ -319,7 +320,7 @@ const projects: Project[] = [
       ],
     },
     github: "https://github.com/KristinaSabitova/dominus",
-    live: "/assets/demos/domini-demo.webm",
+    live: "/assets/demos/domini-demo.mp4",
     get content() {
       return (
         <div>
@@ -339,7 +340,7 @@ const projects: Project[] = [
             <strong>SENTINEL</strong> analiza direcciones IP. Perfilan la
             infraestructura, no a las personas.
           </P>
-          <DemoVideo src="/assets/demos/domini-demo.webm" poster={asset(SHOTS.domini[0] ?? "")} />
+          <DemoVideo src="/assets/demos/domini-demo.mp4" poster={asset(SHOTS.domini[0] ?? "")} />
           {SHOTS.domini.length > 0 && (
             <>
               <TypographyH3 className="my-4 mt-8">Capturas</TypographyH3>

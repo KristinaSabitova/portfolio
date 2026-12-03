@@ -181,18 +181,18 @@ const projects: Project[] = [
       ],
     },
     github: "https://github.com/KristinaSabitova/secaudit",
-    live: "#",
+    live: "/assets/demos/secaudit-demo.mp4",
     get content() {
       return (
         <div>
           <ProjectsLinks live={this.live} repos={this.github && this.github !== "#" ? [{ label: "Código en GitHub", url: this.github }] : []} />
-          <DemoAccess id="spectra" />
           <TypographyH3 className="my-4 mt-8">Qué es</TypographyH3>
           <P>
             Auditor de seguridad de código con backends LLM intercambiables
             (Claude Code, API de Anthropic, OpenAI y Ollama en local). Nació
             como CLI y ahora también funciona como aplicación web.
           </P>
+          <DemoVideo src="/assets/demos/secaudit-demo.mp4" poster={asset(`${BASE_PATH}/secaudit/cover.png`)} />
           <TypographyH3 className="my-4 mt-8">Cómo funciona</TypographyH3>
           <P>
             Es una auditoría diferencial: guarda la huella SHA-256 de cada

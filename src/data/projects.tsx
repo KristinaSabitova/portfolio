@@ -319,7 +319,7 @@ const projects: Project[] = [
         PROJECT_SKILLS.docker,
       ],
     },
-    github: "https://github.com/KristinaSabitova/dominus",
+    github: "https://github.com/evolve-space/domini",
     live: "/assets/demos/domini-demo.mp4",
     get content() {
       return (
@@ -327,6 +327,7 @@ const projects: Project[] = [
           <ProjectsLinks
             live={this.live}
             repos={[
+              { label: "DOMINI", url: "https://github.com/evolve-space/domini" },
               { label: "DOMINUS", url: "https://github.com/KristinaSabitova/dominus" },
               { label: "SENTINEL", url: "https://github.com/KristinaSabitova/sentinel" },
             ]}

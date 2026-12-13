@@ -282,19 +282,29 @@ export type Experience = {
 export const EXPERIENCE: Experience[] = [
   {
     id: 1,
-    period: "Mayo 2026 – actualidad",
-    title: "Colaboradora freelance en proyectos de ciberseguridad",
+    period: "Octubre 2024 – actualidad",
+    title: "Offensive Security Research",
     company: "Freelance",
     description: [
-      "Soporte a clientes en proyectos de análisis, investigación y documentación de ciberseguridad.",
-      "Reconocimiento pasivo y análisis de exposición externa de activos autorizados con herramientas propias y fuentes abiertas.",
-      "Participación en evaluaciones de seguridad ofensiva sobre activos autorizados: reconocimiento, enumeración y análisis de seguridad web con Nmap, Shodan y Burp Suite, bajo revisión técnica.",
-      "Validación de hallazgos, priorización de riesgos y recomendaciones de remediación.",
-      "Análisis de alertas en laboratorio: revisión de registros, reconstrucción de eventos y criterios de clasificación y escalado.",
-      "Investigación de amenazas en fuentes abiertas, valoración de su fiabilidad y conclusiones con niveles de confianza y recomendaciones defensivas.",
-      "Elaboración de informes y presentaciones para clientes, adaptando hallazgos y recomendaciones a audiencias técnicas y estratégicas.",
+      "Auditorías de seguridad ofensiva sobre activos autorizados: reconocimiento, enumeración y evaluación de aplicaciones web, tomando como referencia OWASP y empleando Nmap, Burp Suite y herramientas de Kali Linux.",
+      "Identificación y validación controlada de vulnerabilidades: revisión de autenticación, autorización, exposición de servicios y vectores de inyección; documentación de evidencias y riesgos.",
+      "Elaboración de informes posteriores a las auditorías y presentación a clientes, con recomendaciones de mitigación priorizadas y conclusiones adaptadas a audiencias técnicas y de negocio.",
+      "Investigación en laboratorio para identificar, reproducir y documentar vulnerabilidades, sus condiciones de explotación y posibles medidas correctoras.",
     ],
     skills: [SkillNames.LINUX, SkillNames.DOCKER, SkillNames.GIT],
+  },
+  {
+    id: 6,
+    period: "Junio 2023 – septiembre 2024",
+    title: "Técnica de ciberinteligencia",
+    company: "INVESTIGAOSINT CONSULTING & TRAINING, LLC",
+    description: [
+      "Apoyo a investigaciones para empresas y particulares mediante búsqueda, contraste y análisis de fuentes abiertas; documentación de hallazgos, fuentes y niveles de confianza.",
+      "Recopilación y correlación de información pública mediante búsquedas avanzadas, consultas WHOIS/DNS y Shodan para contextualizar dominios, infraestructura y exposición digital.",
+      "Apoyo al análisis forense en incidentes de seguridad: revisión de registros, organización de evidencias y reconstrucción de eventos en diferentes proyectos.",
+      "Colaboración en la preparación del congreso de seguridad OSINTOMATICO.",
+    ],
+    skills: [],
   },
   {
     id: 2,
@@ -309,7 +319,7 @@ export const EXPERIENCE: Experience[] = [
   },
   {
     id: 3,
-    period: "En curso, 2026",
+    period: "2026",
     title: "Máster en Ciberseguridad e IA",
     company: "EVOLVE Academy",
     description: [
@@ -317,12 +327,13 @@ export const EXPERIENCE: Experience[] = [
       "Seguridad web: análisis de aplicaciones e identificación y explotación de vulnerabilidades con Burp Suite.",
       "Laboratorios prácticos con documentación de evidencias técnicas e informes.",
       "Entornos y herramientas: Kali Linux · Burp Suite · Nmap · Metasploit · Wireshark · Virtualización.",
+      "Certificación obtenida: eJPTv2 (INE Security). En preparación: OSCP y CISSP.",
     ],
     skills: [SkillNames.LINUX, SkillNames.GIT, SkillNames.GITHUB],
   },
   {
     id: 4,
-    period: "2025 – actualidad",
+    period: "2025 – 2027 (en curso)",
     title: "Grado Superior en Desarrollo de Aplicaciones Web",
     company: "DIGITECH FP",
     description: [

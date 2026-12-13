@@ -10,7 +10,7 @@ const INTERESTS = [
   "Exposición externa",
   "Seguridad web",
   "Seguridad ofensiva",
-  "Operaciones de seguridad",
+  "Seguridad defensiva y cloud",
   "Inteligencia de amenazas",
   "Seguridad de IA",
 ];
@@ -29,6 +29,7 @@ const TECH = [
   "React",
   "Docker",
   "nginx",
+  "AWS IAM",
   "SQL · MySQL · PostgreSQL",
   "Git/GitHub",
 ];
@@ -71,19 +72,20 @@ const AboutSection = () => {
               entender cómo funcionan las cosas fue el punto de partida.
             </p>
             <p>
-              Vengo de otro sector profesional y he reorientado mi carrera
-              hacia la ciberseguridad. Me he formado en seguridad ofensiva y
-              desarrollo web, y desde mayo de 2026 colaboro como freelance en
-              proyectos de análisis de exposición externa,
-              evaluaciones de seguridad sobre activos autorizados e informes
-              para clientes.
+              Vengo del ámbito sanitario, donde trabajé como Técnico Superior en
+              Imagen para el Diagnóstico y Medicina Nuclear, y desde hace unos
+              diez años me formo por mi cuenta en seguridad ofensiva. Trabajo en
+              ciberseguridad desde mediados de 2023: primero en
+              ciberinteligencia y OSINT, y desde octubre de 2024 en auditorías
+              de seguridad ofensiva sobre aplicaciones web, con informes y
+              recomendaciones para clientes.
             </p>
             <p>
               Desarrollo herramientas propias en Python y FastAPI para OSINT,
-              seguridad de IA y auditoría de código, y practico de forma
-              continua en Hack The Box, PortSwigger Web Security Academy y
-              TryHackMe. Me interesan especialmente las operaciones de
-              seguridad y la inteligencia de amenazas.
+              seguridad de IA y auditoría de código, y me centro también en la
+              securización de agentes de IA y servidores MCP. Tengo la
+              certificación eJPTv2, preparo OSCP y CISSP y practico de forma
+              continua en Hack The Box y PortSwigger Web Security Academy.
             </p>
             <div className="grid gap-6 md:grid-cols-2 pt-2">
               <Group title="Áreas de interés" items={INTERESTS} />

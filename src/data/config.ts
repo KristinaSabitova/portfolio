@@ -1,9 +1,9 @@
 const config = {
-  title: "Kristina Solomatova Sabitova | Analista junior de ciberseguridad",
+  title: "Kristina Solomatova Sabitova | Analista de ciberseguridad",
   description: {
-    long: "Portfolio de Kristina Solomatova Sabitova, analista junior de ciberseguridad: OSINT, seguridad web y Python. Herramientas propias de reconocimiento pasivo, seguridad de IA y auditoría de código, con práctica continua en Hack The Box y PortSwigger.",
+    long: "Portfolio de Kristina Solomatova Sabitova, analista de ciberseguridad: seguridad ofensiva y defensiva, IA y cloud. Auditorías de seguridad web, OSINT e inteligencia de amenazas, y herramientas propias de reconocimiento pasivo, seguridad de IA y auditoría de código.",
     short:
-      "Portfolio de Kris: analista junior de ciberseguridad · OSINT, seguridad web y Python.",
+      "Portfolio de Kris: analista de ciberseguridad · Seguridad ofensiva y defensiva · IA · Cloud.",
   },
   keywords: [
     "Kristina Solomatova Sabitova",
@@ -16,6 +16,8 @@ const config = {
     "ciberseguridad",
     "auditoría de código",
     "LLM security",
+    "seguridad de IA",
+    "eJPTv2",
     "Hack The Box",
     "PortSwigger",
   ],

@@ -64,9 +64,12 @@ const HeroSection = () => {
                       "cursor-default sm:text-xl md:text-xl whitespace-nowrap bg-clip-text "
                     )}
                   >
-                    Analista junior de ciberseguridad
+                    Analista de ciberseguridad
                     <br />
-                    <span className="text-base sm:text-lg">OSINT · Seguridad web · Python</span>
+                    <span className="text-base sm:text-lg">
+                      Seguridad ofensiva y defensiva<br className="sm:hidden" />
+                      <span className="hidden sm:inline"> · </span>IA · Cloud
+                    </span>
                   </p>
                 </BlurIn>
               </div>

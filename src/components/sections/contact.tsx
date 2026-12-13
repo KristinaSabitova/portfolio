@@ -32,9 +32,9 @@ const ContactSection = () => {
           <CardHeader>
             <CardTitle className="text-4xl">Escríbeme</CardTitle>
             <CardDescription className="text-base leading-relaxed">
-              Abierta a posiciones de analista junior de ciberseguridad:
-              OSINT, seguridad web, operaciones de seguridad e inteligencia de
-              amenazas. Escríbeme por donde te vaya mejor.
+              Abierta a posiciones de analista de ciberseguridad: seguridad
+              ofensiva, seguridad web, inteligencia de amenazas y seguridad de
+              IA. Escríbeme por donde te vaya mejor.
             </CardDescription>
           </CardHeader>
           <CardContent className="flex flex-col gap-4">

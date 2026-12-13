@@ -284,7 +284,7 @@ export const EXPERIENCE: Experience[] = [
     id: 1,
     period: "Octubre 2024 – actualidad",
     title: "Offensive Security Research",
-    company: "Freelance",
+    company: "Cyberxia Security S.L.",
     description: [
       "Auditorías de seguridad ofensiva sobre activos autorizados: reconocimiento, enumeración y evaluación de aplicaciones web, tomando como referencia OWASP y empleando Nmap, Burp Suite y herramientas de Kali Linux.",
       "Identificación y validación controlada de vulnerabilidades: revisión de autenticación, autorización, exposición de servicios y vectores de inyección; documentación de evidencias y riesgos.",
@@ -297,8 +297,9 @@ export const EXPERIENCE: Experience[] = [
     id: 6,
     period: "Junio 2023 – septiembre 2024",
     title: "Técnica de ciberinteligencia",
-    company: "INVESTIGAOSINT CONSULTING & TRAINING, LLC",
+    company: "OSINTOMÁTICO Conference",
     description: [
+      "Colaboración profesional con INVESTIGAOSINT CONSULTING & TRAINING, LLC.",
       "Apoyo a investigaciones para empresas y particulares mediante búsqueda, contraste y análisis de fuentes abiertas; documentación de hallazgos, fuentes y niveles de confianza.",
       "Recopilación y correlación de información pública mediante búsquedas avanzadas, consultas WHOIS/DNS y Shodan para contextualizar dominios, infraestructura y exposición digital.",
       "Apoyo al análisis forense en incidentes de seguridad: revisión de registros, organización de evidencias y reconstrucción de eventos en diferentes proyectos.",

@@ -73,12 +73,12 @@ const AboutSection = () => {
             </p>
             <p>
               Vengo del ámbito sanitario, donde trabajé como Técnico Superior en
-              Imagen para el Diagnóstico y Medicina Nuclear, y desde hace unos
-              diez años me formo por mi cuenta en seguridad ofensiva. Trabajo en
-              ciberseguridad desde mediados de 2023: primero en
-              ciberinteligencia y OSINT, y desde octubre de 2024 en auditorías
-              de seguridad ofensiva sobre aplicaciones web, con informes y
-              recomendaciones para clientes.
+              Imagen para el Diagnóstico y Medicina Nuclear, y durante los
+              últimos diez años me he formado por mi cuenta en seguridad
+              ofensiva. Mi trayectoria en ciberseguridad pasa por la
+              ciberinteligencia y el OSINT, y desde octubre de 2024 por las
+              auditorías de seguridad ofensiva sobre aplicaciones web, con
+              informes y recomendaciones para clientes.
             </p>
             <p>
               Desarrollo herramientas propias en Python y FastAPI para OSINT,

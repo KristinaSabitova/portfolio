@@ -295,7 +295,7 @@ export const EXPERIENCE: Experience[] = [
   },
   {
     id: 6,
-    period: "Junio 2023 – septiembre 2024",
+    period: "Enero 2023 – septiembre 2024",
     title: "Técnica de ciberinteligencia",
     company: "OSINTOMÁTICO Conference",
     description: [
